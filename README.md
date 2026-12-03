@@ -38,8 +38,6 @@ Harbor Yard · Highway Semis · Iceberg · Train · Volcano · Window Washer Sca
 
 Skeleton King · Slime · Banana Ninja · Ninja Cat · Cool Llama · Game Robot
 
-Once in a while you'll see **iKONN** or his brother **TSUNAMI** playing with their own custom Gang Freaks avatars. Be sure to say hi! 👋
-
 ## 🕹️ Controls
 
 | Action | Keyboard / mouse | Phone | Gamepad |
