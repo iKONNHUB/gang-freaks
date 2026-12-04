@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">GANG FREAKS</h1>
-<!--ver--><p align="center"><sub><b>Version 0.8.33</b> · Updated Dec 3, 2026</sub></p><!--/ver-->
+<!--ver--><p align="center"><sub><b>Version 0.8.34</b> · Updated Dec 3, 2026</sub></p><!--/ver-->
 <p align="center"><b>Wobbly physics brawls for up to 6 players — by iKONN</b></p>
 
 <p align="center">
